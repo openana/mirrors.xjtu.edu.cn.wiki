@@ -1,6 +1,6 @@
 ### 快速使用
 
-修改 `$HOME/.condarc` 文件（Windows 为用户名目录下的 `.condarc` 文件）中内容
+修改 `$HOME/.condarc` 文件（Windows 为 `%USERPROFILE%\.condarc` 文件）为如下内容
 
 ```yaml
 channels:
@@ -13,6 +13,8 @@ default_channels:
 custom_channels:
   pkgs/pro: https://mirrors.xjtu.edu.cn/anaconda
 ```
+
+修改完成后，务必使用 `conda clean -i` 命令清理缓存索引，以确保使用镜像站分发的索引
 
 ### 完全配置（现有镜像列表，使用时根据需要解除注释）
 
