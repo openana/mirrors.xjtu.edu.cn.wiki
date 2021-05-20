@@ -1,6 +1,6 @@
 ### 快速使用
 
-修改 `$HOME/.condarc` 文件（Windows 为 `%USERPROFILE%\.condarc` 文件）为如下内容
+修改或创建 `$HOME/.condarc` 文件（Windows 为 `%USERPROFILE%\.condarc` 文件），并对应修改如下内容
 
 ```yaml
 channels:
