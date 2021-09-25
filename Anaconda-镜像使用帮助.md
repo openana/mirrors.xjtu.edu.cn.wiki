@@ -35,12 +35,12 @@ channels:
 #   multichannel.
 # 
 default_channels:
-  # - https://mirrors.bfsu.edu.cn/anaconda/pkgs/free
-  - https://mirrors.bfsu.edu.cn/anaconda/pkgs/main
-  # - https://mirrors.bfsu.edu.cn/anaconda/pkgs/mro
-  # - https://mirrors.bfsu.edu.cn/anaconda/pkgs/msys2
-  # - https://mirrors.bfsu.edu.cn/anaconda/pkgs/pro
-  - https://mirrors.bfsu.edu.cn/anaconda/pkgs/r
+  # - https://mirrors.xjtu.edu.cn/anaconda/pkgs/free
+  - https://mirrors.xjtu.edu.cn/anaconda/pkgs/main
+  # - https://mirrors.xjtu.edu.cn/anaconda/pkgs/mro
+  # - https://mirrors.xjtu.edu.cn/anaconda/pkgs/msys2
+  # - https://mirrors.xjtu.edu.cn/anaconda/pkgs/pro
+  - https://mirrors.xjtu.edu.cn/anaconda/pkgs/r
 
 # custom_channels (map: primitive)
 #   A map of key-value pairs where the key is a channel name and the value
